@@ -1,6 +1,6 @@
-- in node/app/routes: neue Route definieren
-- in node/app/views: neue View anlegen
-- in node/app/controller: neuen Controller anlegen
-- in node/config/express.js: neue Route registrieren
+- node/app/routes: create new route
+- node/app/views: create new view
+- node/app/controller: create new controller
+- node/config/express.js: register new route
 
-- vagrant neu starten
+- restart vagrant
